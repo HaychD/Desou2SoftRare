@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desou2SoftRare", "Desou2SoftRare\Desou2SoftRare.csproj", "{0EB68D18-E34B-4A6C-9CA2-FCEB3F1CF7AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EB68D18-E34B-4A6C-9CA2-FCEB3F1CF7AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EB68D18-E34B-4A6C-9CA2-FCEB3F1CF7AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EB68D18-E34B-4A6C-9CA2-FCEB3F1CF7AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EB68D18-E34B-4A6C-9CA2-FCEB3F1CF7AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D855715-62A1-43EF-A55E-C5C56B95F50B}
+	EndGlobalSection
+EndGlobal
